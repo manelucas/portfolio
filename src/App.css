@@ -261,14 +261,17 @@ li {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .contact-form__submit {
   flex: 0 0 auto;
+  max-width: 150px;
   margin-left: auto;
+  padding: 6px 20px;
   font: inherit;
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
 }

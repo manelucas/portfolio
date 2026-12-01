@@ -133,7 +133,7 @@ const Contact = () => {
                                     disabled={status === 'sending'}
                                     aria-busy={status === 'sending'}
                                 >
-                                    {status === 'sending' ? 'Sending…' : 'Send message'}
+                                    {status === 'sending' ? 'Sending…' : 'Send'}
                                 </button>
                             </div>
                         </form>

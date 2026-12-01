@@ -25,7 +25,7 @@ const About = () => {
                     newer tools too, and I'll bring one in when it makes a site faster or the work more efficient.
                 </p>
                 <p>
-                    Away from the keyboard, I enjoy travelling, playing guitar, football and squash, and I'm always up for a game of chess or cards
+                    Away from the keyboard, I enjoy travelling, playing guitar, football and squash, and I'm always up for a game of chess or cards.
                 </p>
             </div>
         </section>
