@@ -202,6 +202,100 @@ li {
   color: var(--color-accent);
 }
 
+/* Contact form */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.contact-form__field input,
+.contact-form__field textarea {
+  font: inherit;
+  font-weight: 400;
+  color: var(--color-text);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 10px 14px;
+  resize: vertical;
+}
+
+.contact-form__field input[aria-invalid="true"],
+.contact-form__field textarea[aria-invalid="true"] {
+  border-color: var(--color-accent);
+}
+
+.contact-form__error {
+  min-height: 1.2em;
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--color-accent);
+}
+
+.contact-form__field input:focus-visible,
+.contact-form__field textarea:focus-visible {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+/* Status message on the left, button pushed to the right */
+.contact-form__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.contact-form__submit {
+  flex: 0 0 auto;
+  margin-left: auto;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form__submit:disabled,
+.contact-form__submit:disabled:hover {
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+}
+
+.contact-form__submit[aria-busy="true"] {
+  cursor: wait;
+}
+
+.contact-form__status {
+  flex: 1 1 240px;
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.contact-form__alt {
+  margin: 8px 0 0;
+}
+
 /* Project cards */
 
 .project-card {
@@ -249,8 +343,40 @@ li {
   padding: 22px;
 }
 
-.project-card__body h3 {
+.project-card__title {
   margin: 0;
+}
+
+.project-card__status {
+  margin: auto 0 0;
+  padding-top: 8px;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+.project-card__role {
+  margin: 0 0 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.project-group + .project-group {
+  margin-top: 56px;
+}
+
+.project-group__heading {
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+  color: var(--color-heading);
+}
+
+.project-group__intro {
+  margin: 0 0 24px;
+  color: var(--color-text-muted);
 }
 
 .project-card__description {
@@ -294,7 +420,7 @@ li {
   text-align: center;
   font-weight: 600;
   padding: 8px 18px;
-  border-radius: 999px;
+  border-radius: 6px;
   text-decoration: none;
   border: 2px solid var(--color-accent);
   background: var(--color-accent);

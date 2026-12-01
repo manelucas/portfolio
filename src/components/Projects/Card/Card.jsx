@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Card = ({ image, title, description, technologies = [], link }) => {
+const Card = ({ image, title, role, description, technologies = [], link, status }) => {
 
     return (
         <article className={`project-card${link ? ' project-card--linked' : ''}`}>
@@ -8,7 +8,10 @@ const Card = ({ image, title, description, technologies = [], link }) => {
                 <img src={image} alt={`Screenshot of ${title}`} className="project-card__img" loading="lazy" />
             </div>
             <div className="project-card__body">
-                <h3>{title}</h3>
+                <header className="project-card__header">
+                    {role && <p className="project-card__role">{role}</p>}
+                    <h4 className="h3 project-card__title">{title}</h4>
+                </header>
                 <p className="project-card__description">{description}</p>
 
                 {technologies.length > 0 && (
@@ -17,6 +20,10 @@ const Card = ({ image, title, description, technologies = [], link }) => {
                             <li key={tech} className="tag">{tech}</li>
                         ))}
                     </ul>
+                )}
+
+                {!link && status && (
+                    <p className="project-card__status">{status}</p>
                 )}
 
                 {link && (

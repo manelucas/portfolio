@@ -1,34 +1,34 @@
 import React from 'react'
 
 const About = () => {
-    return(
-        <>
-            <section id="about">
-              <div className="section-heading">
-                  <h2>
-                      About
-                  </h2>
-              </div>
-              <div className="content-section">
-                  <div className="d-flex g-1 align-items-center pb-4 md-flex-column">
-                      {/* <img className="profile-img" loading="lazy" src={ProfileImage} alt="Profile image"/> */}
-                        <p>
-                            Olá! <br/> I am a Portuguese native who has called Bristol home since 2013.
-                            To enhance my skills in tech, I enrolled on two coding bootcamps where I delved deeply into web development. Through this course and development of personal projects, I acquired technical skills that enabled me to build projects from start to deployment. 
-                        </p>
-                  </div>
-                  <p>
-                  I work in software development with a strong interest on design, ideation, UX, and accessibility. My work experience encompasses both frontend and backend web development, from code architechture to the development of new features, maintenance, testing and bug fixing.
-                  </p>
-                  <p>
-                  In 2022, I embraced a new challenge by co-founding and assuming the role of technical lead at a cybersecurity startup - Iotabl. This venture provided me with invaluable experience in agile methodology, sprint planning, and leading the code architecture.
-                  </p>
-                  <p>
-                  Over the past year, I've been a pivotal member of the Governance360 team, implementing the development of intricate features within our application while also spearheading the ongoing enhancement and maintenance of our commercial website.
-                  </p>
-              </div>
-          </section>
-        </>
+    return (
+        <section id="about">
+            <div className="section-heading">
+                <h2>About</h2>
+            </div>
+            <div className="content-section">
+                <p>
+                    I'm a full stack developer based in Bristol, originally from Portugal. Much of what I've worked on
+                    I've built from the ground up, from my own start-ups to client sites for large brands, so I'm used
+                    to owning a project from the first conversation to the day it goes live and beyond.
+                </p>
+                <p>
+                    I like to move quickly without cutting corners. I'll get a working version in front of people early,
+                    but nothing ships without clean, tested and accessible code behind it, so it's easy to build on later.
+                    Whether it's a portfolio, a website your team can update themselves or an MVP to test a new idea,
+                    I can take it from brief to launch.
+                </p>
+                <p>
+                    I'm adaptable and choose the stack to suit the project, not the other way round. I'm most at home with
+                    React, Next.js, TypeScript and Tailwind on the front end, Laravel and NestJS on the back end, WebSockets
+                    or Socket.io for anything real-time, and WordPress, Drupal, Sanity or HubSpot for content. I'm always looking at
+                    newer tools too, and I'll bring one in when it makes a site faster or the work more efficient.
+                </p>
+                <p>
+                    Away from the keyboard, I enjoy travelling, playing guitar, football and squash, and I'm always up for a game of chess or cards
+                </p>
+            </div>
+        </section>
     )
 }
 

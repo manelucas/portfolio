@@ -8,9 +8,9 @@ const Home = () => {
                     <div className='pb-3'>
                         <img className="profile-img" loading="lazy" src={ProfileImage} alt="Manuel Lucas"/>
                     </div>
-                    <h1 className="main-title">Software Developer</h1>            
+                    <h1 className="main-title">Full Stack Developer</h1>            
                     <span className="d-block author">Manuel Lucas</span>
-                    <p className="intro-cta">Check out below for more</p>
+                    <p className="intro-cta">I take websites and products from first idea to launch.</p>
                     
                 </div>
             </section>
