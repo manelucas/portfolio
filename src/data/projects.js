@@ -9,6 +9,7 @@ import KrusGamesImage from '../assets/krus_games.png'
 import AlpheraImage from '../assets/alphera.jpg'
 import DaikinImage from '../assets/daikin.jpg'
 import OsborneClarkeImage from '../assets/osborne_clarke.jpg'
+import MomAndMeImage from '../assets/momandme.jpg'
 
 /*
   To add a project, drop its screenshot in src/assets, import it above
@@ -53,6 +54,15 @@ const projects = [
         description: "Full stack development on the UK website for Daikin, the heating and air conditioning manufacturer.",
         technologies: ["Laravel", "JavaScript", "Tailwind CSS"],
         link: { url: "https://www.daikin.co.uk", text: "Visit website" }
+    },
+    {
+        title: "Mom and Me",
+        category: "work",
+        role: "Web developer (freelance)",
+        image: MomAndMeImage,
+        description: "Website for a playgroup and baby centre in Lisbon, in Portuguese and English. I worked with the client from design through to launch, set up the SEO, and added a Git-based CMS so they can manage their own content long term.",
+        technologies: ["Astro", "TypeScript", "Sveltia CMS", "Cloudflare Pages"],
+        link: { url: "https://momandme.pt", text: "Visit website" }
     },
     {
         title: "Governance360",

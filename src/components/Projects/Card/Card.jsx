@@ -4,9 +4,11 @@ const Card = ({ image, title, role, description, technologies = [], link, status
 
     return (
         <article className={`project-card${link ? ' project-card--linked' : ''}`}>
-            <div className="project-card__image">
-                <img src={image} alt={`Screenshot of ${title}`} className="project-card__img" loading="lazy" />
-            </div>
+            {image && (
+                <div className="project-card__image">
+                    <img src={image} alt={`Screenshot of ${title}`} className="project-card__img" loading="lazy" />
+                </div>
+            )}
             <div className="project-card__body">
                 <header className="project-card__header">
                     {role && <p className="project-card__role">{role}</p>}
