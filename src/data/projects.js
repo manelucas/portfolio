@@ -85,6 +85,7 @@ const projects = [
     {
         title: "No1 South East",
         category: "work",
+        role: "Web developer",
         image: No1SEImage,
         description: "A web app for food venues in south east London that gave users discounts and vouchers. I built venue search, advanced filtering, geolocation and an admin panel.",
         technologies: ["React", "SASS", "Firebase", "API"],
